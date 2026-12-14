@@ -17,9 +17,8 @@
 | **intellegentic** | A tutor explains course material through a student’s interests and points back to the relevant lecture. |
 | **Prediction Market Bot (PMB)** | Tests forecasts for Bitcoin and Central Park’s daily high temperature with simulated trades. |
 | **CSE Career Explorer** | An independent student project connecting computer science courses to skills employers request. |
-| **Warren Street Run** | An endless run through Brooklyn with rooftop jumps, token streaks, and a daily challenge. |
+| **Brooklyn Portfolio** | Explore my projects in the lab, browse my photos in the gallery, or race across rooftops in *Warren Street Run*. |
 | **ModForge AI** | Turns a player’s idea for an item, block, or recipe into a playable Minecraft mod. |
-| **Brooklyn Portfolio** | A walkable neighborhood with my projects in the lab and my photos in the gallery. |
 
 ## Work and careers
 
